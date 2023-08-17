@@ -79,10 +79,12 @@ This event can be triggered to load the Rock Data struct variable into the indiv
 
 This event can be triggered to save the individual rock data variables into the Rock Data struct variable. This can be used to save rock data to a saved game using this event.
 
+<br><br>
 
+# Set Rock Model Scale
+![image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/b38f6eca-bbf2-4ede-825d-6e343e48a80b)
 
-
-
+This event can be triggered to set the rock model scale using the Scale Multiplier input.
 
 
 

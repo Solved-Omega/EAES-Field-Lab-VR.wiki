@@ -6,14 +6,17 @@ This actor can be spawned in the level by the user via the `Rock Inventory Widge
 
 # Events
 - BeginPlay
+- Assign Rock Unique ID
+- Load Mesh and Texture Data
 - Load Custom Mesh
 - Load Texture
 - Attach To This Actor
 - Clear Meshes
-- Load Mesh and Texture Data
 - Load Rock Data
-- Assign Rock Unique ID
-- Set Rock Model Scale
 - Save Rock Data
+- Set Rock Model Scale
+
+#
+
 
 

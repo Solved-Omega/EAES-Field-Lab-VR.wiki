@@ -5,7 +5,7 @@ The Player Controller is used for controlling pawn actors.
 This is used as the default Player Controller for this project.
 
 # Events
-- Load Mesh
+- [Load Mesh](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/EAES-Player-Controller#load-mesh)
 
 <br><br>
 

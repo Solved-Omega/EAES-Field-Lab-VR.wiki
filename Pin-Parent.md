@@ -1,5 +1,5 @@
 # Overview
-A simple blueprint that can be used as a parent class for map markers.
+A blueprint that can be used as a parent class for map markers.
 
 # Usage
 This parent blueprint allows you to create a child class that the user is able to place and view in the `Minimap Widget`.

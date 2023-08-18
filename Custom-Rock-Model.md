@@ -5,16 +5,16 @@ This blueprint allows the user to import custom rock models in the `.obj` or `.f
 This actor can be spawned in the level by the user via the `Rock Inventory Widget` (Y button) which can only be accessed if the user is in Instructor Mode.
 
 # Events
-- BeginPlay
-- Assign Rock Unique ID
-- Load Mesh and Texture Data
-- Load Custom Mesh
-- Load Texture
-- Attach To This Actor
-- Clear Meshes
-- Load Rock Data
-- Save Rock Data
-- Set Rock Model Scale
+- [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#beginplay)
+- [Assign Rock Unique ID](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#assign-rock-unique-id)
+- [Load Mesh and Texture Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#load-mesh-and-texture-data)
+- [Load Custom Mesh](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#load-custom-mesh)
+- [Load Texture](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#load-texture)
+- [Attach To This Actor](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#attach-to-this-actor)
+- [Clear Meshes](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#clear-meshes)
+- [Load Rock Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#load-rock-data)
+- [Save Rock Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#save-rock-data)
+- [Set Rock Model Scale](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#set-rock-model-scale)
 
 <br><br>
 

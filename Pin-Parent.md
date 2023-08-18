@@ -5,7 +5,7 @@ A simple blueprint that can be used as a parent class for map markers.
 This blueprint is a template for creating new map marker actors which can be placed and viewed in the Minimap.
 
 # Events 
-- BeginPlay
+- [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Pin-Parent#beginplay)
 
 <br><br>
 

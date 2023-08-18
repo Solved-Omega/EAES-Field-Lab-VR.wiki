@@ -5,8 +5,8 @@ A simple blueprint class that can be used as a parent class for `Preset Rocks`.
 This parent blueprint allows you to create a child class that can be modified to store specific rock data and its model.
 
 # Events 
-- BeginPlay
-- Set Rock Scale
+- [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Preset-Rock-Parent#beginplay)
+- [Set Rock Scale](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Preset-Rock-Parent#set-rock-scale)
 
 <br><br>
 

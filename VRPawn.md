@@ -23,19 +23,52 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 <br><br>
 
 # BeginPlay
-# Get Widget References
-# Load Saved Data
-# Toggle Lasers
-# Close All Widgets
-# Disable User Controls
-# Mark Object Discovered
-# Toggle Pause Menu
-# Toggle Journal Menu
-# Toggle Custom Model Loader
-# Toggle Minimap Menu
-# Toggle Rock Menu
 
+
+# Get Widget References
+Creates and stores widget references for later use.
 <br><br>
+
+# Load Saved Data
+Loads Saved Data from the Player Save Data.
+<br><br>
+
+# Toggle Lasers
+Toggles hand lasers which act like cursors for widget menus.
+<br><br>
+
+# Close All Widgets
+Closes all widget menus, opened and unopened.
+<br><br>
+
+# Disable User Controls
+Disabled user controls such as teleportation.
+<br><br>
+
+# Mark Object Discovered
+Sets the Discovered variable for the held object to true.
+<br><br>
+
+# Toggle Pause Menu
+Opens/Closes Pause Menu.
+<br><br>
+
+# Toggle Journal Menu
+Opens/Closes Journal Menu.
+<br><br>
+
+# Toggle Custom Model Loader
+Opens/Closes Custom Model Loader.
+<br><br>
+
+# Toggle Minimap Menu
+Opens/Closes Minimap Menu.
+<br><br>
+
+# Toggle Rock Menu
+Opens/Closes Rock Menu.
+<br><br>
+
 # Is In Level?
 # Toggle Menu
 # Open Menu Check

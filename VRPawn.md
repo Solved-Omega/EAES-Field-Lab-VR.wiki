@@ -70,5 +70,13 @@ Opens/Closes Rock Menu.
 <br><br>
 
 # Is In Level?
+Returns whether the user is in this specific level or not.
+<br><br>
+
 # Toggle Menu
+Toggles Widget Menu for the user.
+<br><br>
+
 # Open Menu Check
+Returns an int value which determines whether the user should be able to open the menu or not.
+<br><br>

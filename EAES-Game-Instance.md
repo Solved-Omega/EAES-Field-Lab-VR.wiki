@@ -1,4 +1,6 @@
 # Overview
+Any Functions and Variables that is required access in different Levels can be implemented in the EAES Game Instance.
+
 
 # Functions
 ## Delete All Preset Rocks

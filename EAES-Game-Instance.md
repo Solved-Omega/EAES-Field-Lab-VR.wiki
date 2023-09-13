@@ -3,13 +3,19 @@ Any Functions and Variables that is required access in different Levels can be i
 
 
 # Functions
-## Delete All Preset Rocks
-Deletes all the Preset Rock Objects in the Level.
+## Destroy All Preset Rocks
+![image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/7f8013b8-3744-4e61-92e8-27b64fab719f)
 
-## Delete All Custom Rocks
-Deletes all the Custom Rock Objects in the level.
-
+Destroys all the Preset Rock Objects in the Level.
 <br><br>
+
+## Destroy All Custom Rocks
+![image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/8e954ff3-c94b-42b8-bb3a-796f0cf53ac0)
+
+Destroys all the Custom Rock Objects in the level.
+<br><br>
+
+
 # Variables
 ## Load New Level?
 Used check if it should load a new Main Level or Load a Saved Game.

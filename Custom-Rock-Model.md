@@ -4,6 +4,26 @@ This blueprint allows the user to import custom rock models in the `.obj` or `.f
 # Usage
 This actor can be spawned in the level by the user via the `Rock Inventory Widget` (Y button) which can only be accessed if the user is in Instructor Mode.
 
+# Requirements 
+To import a custom rock model into the experience, there are 4 files required to properly import the model. 
+- 3D Model
+- Rock Texture*
+- Rock Display Image*
+- Rock Thin Layer Image*
+
+*must be a ``.png``
+
+These files must also follow a strict naming convention.
+- 3D model must be named ``FolderName.fbx`` or ``FolderName.obj``
+- Rock Texture must be named ``FolderName_T.png``
+- Rock Display Image must be named ``FolderName_Image.png``
+- Rock Thin Layer Image must be named ``FolderName_TL.png``
+
+Example: This example is inside a folder named ``rock``
+
+![image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/3a7f5c83-08ce-48db-8c63-9e68bac8d712)
+
+
 # Events
 - [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#beginplay)
 - [Assign Rock Unique ID](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model#assign-rock-unique-id)

@@ -2,7 +2,7 @@
 This blueprint allows the user to import custom rock models in the `.obj` or `.fbx` format at runtime. 
 
 # Usage
-This actor can be spawned in the level by the user via the `Rock Inventory Widget` (Y button) which can only be accessed if the user is in Instructor Mode.
+This actor can be spawned in the level by the user via the `Rock Inventory Widget` (Y button) which can only be accessed if the user is in Instructor Mode. To replace the template cube with your own 3D model, while holding the cube, `open the Customize Rock Widget` (A button) and select the folder containing all the requirements.
 
 # Requirements 
 To import a custom rock model into the experience, there are 4 files required to properly import the model. 

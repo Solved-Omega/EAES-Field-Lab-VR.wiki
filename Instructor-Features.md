@@ -58,3 +58,6 @@ You must enable Instructor Mode to use this feature.
 
 1. Grab the rock you want to modify and press the A button on the right controller.
 2. Modify the Rock and press the save button
+
+# Custom 3D Models
+For importing custom 3D models, see [Custom Rock Model](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/Custom-Rock-Model)

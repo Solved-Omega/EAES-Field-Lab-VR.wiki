@@ -49,3 +49,12 @@ Note: The image must be in a `.png` format
 ![Screenshot 2023-10-06 105645](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/498c8023-32b4-49cd-b4ea-4453191e24ac)
 
 5. Load the project like normal and you should see the thin section image for the rock you've modified.
+
+<br><br>
+
+# Customizing Rocks
+This feature allows instructors to modifying Rock objects such as the name, size and rock test.
+You must enable Instructor Mode to use this feature. 
+
+1. Grab the rock you want to modify and press the A button on the right controller.
+2. Modify the Rock and press the save button

@@ -6,7 +6,9 @@ Click the Douglas College logo in the Settings Menu 5 times.
 
 <br><br>
 
-# Instructor Mode Functions
+# Instructor Mode Settings
+These functions can be found in the `Pause Menu` -> `Instructor Settings`. If the Instructor Settings button doesn't appear, make sure that Instructor Mode is enabled.
+
 ## Remove All Preset Rocks
 Remove/Destroy all the preset rocks in the level.
 <br><br>

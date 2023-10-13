@@ -22,4 +22,7 @@ Destroys all the Custom Rock Objects in the level.
 | Load New Level? | Boolean | Used check if it should load a new Main Level or Load a Saved Game. |
 | Number of Unique Rocks | Integer | Used to keep track of the number of Unique Rocks in the Level which is used for assigning Rock IDs and Rock Names. |
 | Current Save Slot | Integer | Used to keep track of which Save Slot the game should be saved into. |
-| Rock Test List | String Array | used to keep track of all Rock Tests that can be performed on Rocks. |
+| Rock Test List | String Array | Used to keep track of all Rock Tests that can be performed on Rocks. |
+| Number of Discovered Rocks | Used to keep track of how many rocks have been discovered. |
+| Number of Unique Preset Rocks | Used to keep track how many unique preset rocks are in the level. |
+| Number of Unique Custom Rocks | Used to keep track how many unique custom rocks are in the level. |

@@ -36,81 +36,91 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 <br><br>
 
 
-# Tick
+## Tick
+For every tick, this event sets the widget's location and rotation to a comfortable place for the user to look at.
 <br><br>
 
-# BeginPlay
+## BeginPlay
+On begin play, this calls the Initial Setup, Get Widget References, Get Game Instance Reference, Load Player Data, and Set Player Transform.
 <br><br>
 
-# Get Widget References
+## Get Widget References
 Creates and stores widget references for later use.
 <br><br>
 
-# Load Player Data
+## Load Player Data
 Loads Saved Data from the Player Save Data.
 <br><br>
 
-# Toggle Lasers
-Toggles hand lasers which act like cursors for widget menus.
+## Toggle Lasers
+Toggles hand lasers that act like a cursor for widget menus.
 <br><br>
 
-# Close All Widgets
-Closes all widget menus, opened and unopened.
+## Close All Widgets
+Closes all opened widget menus.
 <br><br>
 
-# Disable User Controls
-Disabled user controls such as teleportation.
+## Disable User Controls
+Disabled user controls such as teleportation and the ability to open widget menus.
 <br><br>
 
-# Set Held Object Discovered
+## Set Held Object Discovered
 Sets the Discovered variable for the held object to true.
 <br><br>
 
-# Toggle Pause Menu
+## Toggle Pause Menu
 Opens/Closes Pause Menu.
 <br><br>
 
-# Toggle Journal Menu
+## Toggle Journal Menu
 Opens/Closes Journal Menu.
 <br><br>
 
-# Toggle Custom Model Loader
+## Toggle Custom Model Loader
 Opens/Closes Custom Model Loader.
 <br><br>
 
-# Toggle Minimap Menu
+## Toggle Minimap Menu
 Opens/Closes Minimap Menu.
 <br><br>
 
-# Toggle Rock Menu
+## Toggle Rock Menu
 Opens/Closes Rock Menu.
 <br><br>
 
-- Load Thin Section Image
-- Try Pull Right
-- Trigger Grab Right
-- Release Grab Right
-- Try Pull Left
-- Trigger Grab Left
-- Release Grab Left
-- Unlock Virtual Keyboard
-- Set Widget Transform
-- Initial Setup
-- Set Player Transform
-- Get Game Instance Reference
+## Load Thin Section Image
+Loads the Custom Thin Section Image for Preset Rocks.
+<br><br>
+
+## Try Pull Right
+Tries to pull valid objects to the right hand.
+<br><br>
+
+## Trigger Grab Right
+Trigger the event to grab valid objects with the right hand.
+<br><br>
+
+## Release Grab Right
+Release any objects in the right hand.
+<br><br>
+
+## Try Pull Left
+Tries to pull valid objects to the left hand.
+<br><br>
+
+## Trigger Grab Left
+Trigger the event to grab valid objects with the left hand.
+<br><br>
+## Release Grab Left
+## Unlock Virtual Keyboard
+## Set Widget Transform
+## Initial Setup
+## Set Player Transform
+## Get Game Instance Reference
 
 # Functions
 | Function | Input(s) | Output(s) | Description |
 | -------- | -------- | --------- | ----------- |
 | Is In Level? | Level | Bool | Returns true if the user is in the specified level |
-| -------- | -------- | --------- | ----------- |
-| Toggle Menu | 
-
-
-# Toggle Menu
-Toggles Widget Menu for the user.
-<br><br>
-
-# Open Menu Check
-Returns an int value which determines whether the user should be able to open the menu or not.
-<br><br>
+| Toggle Menu | Target Widget <br/> Widget Visibility <br/> Widget <br/> Laser Visibility <br/> Allow User Teleportation | Menu State | Returns the current state of the widget being displayed (visible or hidden) |
+| Open Menu Check | Can Open? <br/> Is Open? <br/> Allow in Main Menu Level? <br/> Allow in Tutorial Level? <br/> Allow in Gallery Level? <br/> Allow in Main Level? <br/> Instructor Only? | State | Returns a string state (open or close) the widget should be in after the check. |

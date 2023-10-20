@@ -2,9 +2,9 @@
 The VRPawn is a pawn actor that is controlled by the user. It handles most of the user functions such as movement, opening widgets, object interactions, and more.
 
 # Events
-- BeginPlay
-- Get Widget References
-- Load Saved Data
+- [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#beginplay)
+- [Get Widget References](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#get-widget-references)
+- [Load Player Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#load-player-data)
 - Toggle Lasers
 - Close All Widgets
 - Disable User Controls
@@ -29,7 +29,7 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 Creates and stores widget references for later use.
 <br><br>
 
-# Load Saved Data
+# Load Player Data
 Loads Saved Data from the Player Save Data.
 <br><br>
 

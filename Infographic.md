@@ -3,9 +3,12 @@ Infographic is an actor that can be placed in any level. Upon interaction, the a
 
 # Events
 ## Tick
+For every tick, this sets the infographic rotation to always face the user and test if the user is far and hide the infographic image if necessary.
 <br><br>
 
 ## BeginPlay
+On begin player, it gets a reference of the player and saves the current actor transform to a variable.
+<br><br>
 
 ## Show Infographic
 Shows the Infographic Image.

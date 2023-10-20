@@ -19,6 +19,7 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 - Try Pull Right
 - Trigger Grab Right
 - Release Grab Right
+- Try Pull Left
 - Trigger Grab Left
 - Release Grab Left
 - Unlock Virtual Keyboard

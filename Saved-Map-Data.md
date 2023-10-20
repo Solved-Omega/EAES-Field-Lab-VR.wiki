@@ -1,5 +1,5 @@
 # Overview
-Any Map related data should be saved on this save file. 
+Any Map related data should be saved on this save file. Saved data are loaded in the Main Level's on Begin Play event.
 
 # Variables
 | Variable | Type | Description |

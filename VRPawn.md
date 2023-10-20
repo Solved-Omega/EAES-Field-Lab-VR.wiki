@@ -35,8 +35,12 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 
 <br><br>
 
-# BeginPlay
 
+# Tick
+<br><br>
+
+# BeginPlay
+<br><br>
 
 # Get Widget References
 Creates and stores widget references for later use.
@@ -82,9 +86,26 @@ Opens/Closes Minimap Menu.
 Opens/Closes Rock Menu.
 <br><br>
 
-# Is In Level?
-Returns whether the user is in this specific level or not.
-<br><br>
+- Load Thin Section Image
+- Try Pull Right
+- Trigger Grab Right
+- Release Grab Right
+- Try Pull Left
+- Trigger Grab Left
+- Release Grab Left
+- Unlock Virtual Keyboard
+- Set Widget Transform
+- Initial Setup
+- Set Player Transform
+- Get Game Instance Reference
+
+# Functions
+| Function | Input(s) | Output(s) | Description |
+| -------- | -------- | --------- | ----------- |
+| Is In Level? | Level | Bool | Returns true if the user is in the specified level |
+| -------- | -------- | --------- | ----------- |
+| Toggle Menu | 
+
 
 # Toggle Menu
 Toggles Widget Menu for the user.

@@ -111,12 +111,30 @@ Tries to pull valid objects to the left hand.
 ## Trigger Grab Left
 Trigger the event to grab valid objects with the left hand.
 <br><br>
+
 ## Release Grab Left
+Release any objects in the left hand.
+<br><br>
+
 ## Unlock Virtual Keyboard
+Unlocks the Virtual Keyboard from its place and will follow the user camera.
+<br><br>
+
 ## Set Widget Transform
+Sets the left hand widget's location and rotation to a comfortable place to look at.
+<br><br>
+
 ## Initial Setup
+Executes specific nodes to set up for VR experience like the enhanced inputs and hand animations.
+<br><br>
+
 ## Set Player Transform
+Sets the player transform variable to the current player transform.
+<br><br>
+
 ## Get Game Instance Reference
+Gets the Game Instance Reference for convenience.
+<br><br>
 
 # Functions
 | Function | Input(s) | Output(s) | Description |

@@ -2,7 +2,7 @@
 The VRPawn is a pawn actor that is controlled by the user. It handles most of the user functions such as movement, opening widgets, object interactions, and more.
 
 # Events
-- Tick
+- [Tick](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#tick)
 - [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#beginplay)
 - [Get Widget References](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#get-widget-references)
 - [Load Player Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#load-player-data)
@@ -15,27 +15,20 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 - [Toggle Custom Model Loader](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-custom-model-loader)
 - [Toggle Minimap Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-minimap-menu)
 - [Toggle Rock Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-rock-menu)
-- Load Thin Section Image
-- Try Pull Right
-- Trigger Grab Right
-- Release Grab Right
-- Try Pull Left
-- Trigger Grab Left
-- Release Grab Left
-- Unlock Virtual Keyboard
-- Set Widget Transform
-- Initial Setup
-- Set Player Transform
-- Get Game Instance Reference
-
-# Functions
-- Is In Level?
-- Toggle Menu
-- Open Menu Check
+- [Load Thin Section Image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#load-thin-section-image)
+- [Try Pull Right](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#try-pull-right)
+- [Trigger Grab Right](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#trigger-grab-right)
+- [Release Grab Right](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#release-grab-right)
+- [Try Pull Left](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#try-pull-left)
+- [Trigger Grab Left](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#trigger-grab-left)
+- [Release Grab Left](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#release-grab-left)
+- [Unlock Virtual Keyboard](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#unlock-virtual-keyboard)
+- [Set Widget Transform](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#set-widget-transform)
+- [Initial Setup](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#initial-setup)
+- [Set Player Transform](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#set-player-transform)
+- [Get Game Instance Reference](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#get-game-instance-reference)
 
 <br><br>
-
-
 ## Tick
 For every tick, this event sets the widget's location and rotation to a comfortable place for the user to look at.
 <br><br>

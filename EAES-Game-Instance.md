@@ -3,6 +3,10 @@ Any Functions and Variables that is required access in different Levels can be i
 
 
 # Functions
+## Save Game to Slot
+Saves the game to the current save slot loaded.
+<br><br>
+
 ## Destroy All Preset Rocks
 ![image](https://github.com/Solved-Omega/EAES-Field-Lab-VR/assets/113877403/7f8013b8-3744-4e61-92e8-27b64fab719f)
 

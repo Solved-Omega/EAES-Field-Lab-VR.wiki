@@ -2,6 +2,7 @@
 The VRPawn is a pawn actor that is controlled by the user. It handles most of the user functions such as movement, opening widgets, object interactions, and more.
 
 # Events
+- Tick
 - [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#beginplay)
 - [Get Widget References](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#get-widget-references)
 - [Load Player Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#load-player-data)
@@ -9,11 +10,22 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 - [Close All Widgets](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#close-all-widgets)
 - [Disable User Controls](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#disable-user-controls)
 - [Set Held Object Discovered](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#set-held-object-discovered)
-- Toggle Pause Menu
-- Toggle Journal Menu
-- Toggle Custom Model Loader
-- Toggle Minimap Menu
-- Toggle Rock Menu
+- [Toggle Pause Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-pause-menu)
+- [Toggle Journal Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-journal-menu)
+- [Toggle Custom Model Loader](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-custom-model-loader)
+- [Toggle Minimap Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-minimap-menu)
+- [Toggle Rock Menu](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-rock-menu)
+- Load Thin Section Image
+- Try Pull Right
+- Trigger Grab Right
+- Release Grab Right
+- Trigger Grab Left
+- Release Grab Left
+- Unlock Virtual Keyboard
+- Set Widget Transform
+- Initial Setup
+- Set Player Transform
+- Get Game Instance Reference
 
 # Functions
 - Is In Level?

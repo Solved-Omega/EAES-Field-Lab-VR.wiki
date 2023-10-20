@@ -5,9 +5,9 @@ The VRPawn is a pawn actor that is controlled by the user. It handles most of th
 - [BeginPlay](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#beginplay)
 - [Get Widget References](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#get-widget-references)
 - [Load Player Data](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#load-player-data)
-- Toggle Lasers
-- Close All Widgets
-- Disable User Controls
+- [Toggle Lasers](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#toggle-lasers)
+- [Close All Widgets](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#close-all-widgets)
+- [Disable User Controls](https://github.com/Solved-Omega/EAES-Field-Lab-VR/wiki/VRPawn#disable-user-controls)
 - Mark Object Discovered
 - Toggle Pause Menu
 - Toggle Journal Menu
